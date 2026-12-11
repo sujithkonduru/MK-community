@@ -60,6 +60,8 @@ export function BackButton({
       <button
         type="button"
         onClick={handleBack}
+        aria-label="Go back"
+        title="Go back"
         className={`inline-flex items-center gap-2 border text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 ${
           compact
             ? "min-h-9 rounded-lg px-3 py-1.5"
@@ -71,7 +73,6 @@ export function BackButton({
         }`}
       >
         <ArrowLeft size={17} aria-hidden="true" />
-        Back
       </button>
     </div>
   );

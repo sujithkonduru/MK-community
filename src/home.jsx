@@ -95,7 +95,7 @@ const colorStyles = {
   const closeMenu = () => setMenuOpen(false);
 
   return (
-    <div className="min-h-screen overflow-hidden bg-white font-sans text-slate-900">
+    <div className="min-h-screen overflow-x-clip bg-white font-sans text-slate-900">
       <style>{`
         @keyframes floatUp {
           0%, 100% { transform: translateY(0px); }

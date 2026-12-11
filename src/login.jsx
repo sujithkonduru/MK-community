@@ -135,7 +135,7 @@ export default function Login() {
 
       {/* Login form panel */}
       <section className="flex min-h-screen flex-col px-5 py-6 sm:px-10 lg:px-12 xl:px-20">
-        <div className="sticky top-0 z-30 -mx-5 flex items-center justify-between bg-white/95 px-5 py-3 backdrop-blur sm:-mx-10 sm:px-10 lg:-mx-12 lg:px-12 xl:-mx-20 xl:px-20">
+        <div className="fixed inset-x-0 top-0 z-30 flex items-center justify-between bg-white/95 px-5 py-3 backdrop-blur sm:px-10 lg:left-1/2 lg:right-0 lg:px-12 xl:px-20">
           <BackButton className="!mx-0 !w-auto !px-0 !pt-0" />
 
           <Link
@@ -146,6 +146,7 @@ export default function Login() {
             <ArrowRight size={15} className="ml-1 inline" />
           </Link>
         </div>
+        <div className="h-12 shrink-0" aria-hidden="true" />
 
         <div className="mx-auto flex w-full max-w-md flex-1 flex-col justify-center py-12">
           <div className="mb-8">
